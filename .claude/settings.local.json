@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p css js pages)",
+      "Bash(grep -E \"\\\\.\\(jpg|jpeg|png|gif|webp\\)$\")",
+      "Bash(python3 generate_placeholders.py)",
+      "Bash(pip3 install *)",
+      "Bash(python3 /Users/mavro/Downloads/DiseñoWeb/projecto/generate_placeholders.py)"
+    ],
+    "additionalDirectories": [
+      "/Users/mavro/Downloads/DiseñoWeb/projecto"
+    ]
+  }
+}
